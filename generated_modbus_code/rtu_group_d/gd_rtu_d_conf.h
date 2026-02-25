@@ -1,8 +1,8 @@
 /*
  * @Author: wangchao
- * @Date: 2026-02-12 12:32:40
+ * @Date: 2026-02-25 08:50:32
  * @LastEditors: wangchao
- * @LastEditTime: 2026-02-12 12:32:40
+ * @LastEditTime: 2026-02-25 08:50:32
  * @FilePath: \STD_BMS_MB_FW\group_d\gd_rtu_d_conf.h
  * @Description: 全局配置文件
  * Copyright (c) 2026 by Bingshan Guardian, All Rights Reserved.

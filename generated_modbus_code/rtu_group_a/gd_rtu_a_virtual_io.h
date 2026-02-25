@@ -1,8 +1,8 @@
 /*
  * @Author: wangchao
- * @Date: 2026-02-12 12:32:40
+ * @Date: 2026-02-25 08:50:32
  * @LastEditors: wangchao
- * @LastEditTime: 2026-02-12 12:32:40
+ * @LastEditTime: 2026-02-25 08:50:32
  * @FilePath: \STD_BMS_MB_FW\group_a\gd_rtu_a_virtual_io.h
  * @Description: 业务接口
  * Copyright (c) 2026 by Bingshan Guardian, All Rights Reserved.

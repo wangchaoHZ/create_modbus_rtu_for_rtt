@@ -4,7 +4,7 @@ import datetime
 # ==============================================================================
 # 配置部分
 # ==============================================================================
-VARIANTS = ['a', 'b', 'c', 'd']
+VARIANTS = ['a', 'b', 'c', 'd',"eth2","eth3"]
 BASE_OUTPUT_DIR = "generated_modbus_code"
 AUTHOR = "wangchao"
 COPYRIGHT_YEAR = "2026"
@@ -647,7 +647,7 @@ int gd_rtu_init(void) {
     rt_device_control(s_dev, RT_DEVICE_CTRL_CONFIG, &cfg);
     s_sem = rt_sem_create("gs", 0, RT_IPC_FLAG_FIFO);
     s_lock = rt_mutex_create("gl", RT_IPC_FLAG_FIFO);
-    rt_device_open(s_dev, RT_DEVICE_FLAG_INT_RX | RT_DEVICE_OFLAG_RDWR);
+    rt_device_open(s_dev, RT_DEVICE_FLAG_DMA_RX | RT_DEVICE_OFLAG_RDWR);
     rt_device_set_rx_indicate(s_dev, _rx_ind);
     LOG_I("Init OK %s", GD_RTU_SERIAL_NAME);
     return 0;

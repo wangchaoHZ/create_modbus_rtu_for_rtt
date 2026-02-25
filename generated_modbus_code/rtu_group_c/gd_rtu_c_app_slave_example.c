@@ -1,8 +1,8 @@
 /*
  * @Author: wangchao
- * @Date: 2026-02-12 12:32:40
+ * @Date: 2026-02-25 08:50:32
  * @LastEditors: wangchao
- * @LastEditTime: 2026-02-12 12:32:40
+ * @LastEditTime: 2026-02-25 08:50:32
  * @FilePath: \STD_BMS_MB_FW\group_c\gd_rtu_c_app_slave_example.c
  * @Description: Slave Example
  * Copyright (c) 2026 by Bingshan Guardian, All Rights Reserved.
